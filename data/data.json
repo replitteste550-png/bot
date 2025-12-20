@@ -1,0 +1,48 @@
+{
+    "config": {
+        "prices": [],
+        "roles": {
+            "analyst": null,
+            "mediator": null,
+            "support": null,
+            "blacklist": null
+        },
+        "logs": {
+            "general": null,
+            "matches": null,
+            "mediator": null
+        },
+        "mediatorEmbed": {
+            "title": "Painel de Mediadores",
+            "description": "Clique no botão abaixo para entrar ou sair do painel de trabalho.",
+            "color": "#0099ff",
+            "channelId": null
+        },
+        "matchEmbed": {
+            "title": "Partida Competitiva - {{MODALIDADE}} {{TIPO}}",
+            "description": "Preço: {{PREÇO}} Coins",
+            "color": "#ff4444"
+        },
+        "ticketEmbed": {
+            "title": "Suporte e Atendimento",
+            "description": "Selecione a opção desejada no menu abaixo.",
+            "color": "#00ff00",
+            "postChannelId": null,
+            "categoryChannelId": null,
+            "selectOptions": [
+                {"label": "Parcerias", "value": "parcerias"},
+                {"label": "Suporte", "value": "suporte"},
+                {"label": "Virar Influencer", "value": "influencer"}
+            ]
+        },
+        "rankingEmbed": {
+            "title": "Ranking de Jogadores",
+            "description": "Veja seu perfil e o Top 10 do servidor.",
+            "color": "#ffcc00",
+            "channelId": null
+        }
+    },
+    "users": {},
+    "queues": {},
+    "matches": {}
+}
